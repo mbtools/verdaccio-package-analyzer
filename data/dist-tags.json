@@ -3,19 +3,19 @@
     "Package": "@verdaccio/admin-cli",
     "Tags": [
       {
-        "Tag": "latest",
-        "Version": "0.0.1",
-        "PublishDate": "2026-09-27T19:21:19.978Z"
-      },
-      {
         "Tag": "beta",
         "Version": "0.0.1",
         "PublishDate": "2026-09-27T19:21:19.978Z"
       },
       {
+        "Tag": "latest",
+        "Version": "0.0.1",
+        "PublishDate": "2026-09-27T19:21:19.978Z"
+      },
+      {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:33:53.488Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:12.512Z"
       }
     ]
   },
@@ -49,8 +49,8 @@
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:33:03.346Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:11.150Z"
       }
     ]
   },
@@ -79,13 +79,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "8.1.7",
-        "PublishDate": "2026-10-24T15:46:22.319Z"
+        "Version": "8.1.8",
+        "PublishDate": "2026-11-29T18:41:22.749Z"
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:32:51.090Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:54.504Z"
       }
     ]
   },
@@ -119,8 +119,8 @@
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:37:06.116Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:37:09.403Z"
       }
     ]
   },
@@ -179,13 +179,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "8.4.0",
-        "PublishDate": "2026-10-24T15:46:31.092Z"
+        "Version": "8.4.1",
+        "PublishDate": "2026-11-29T18:42:04.966Z"
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:34:27.019Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:56.193Z"
       }
     ]
   },
@@ -214,13 +214,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "8.4.0",
-        "PublishDate": "2026-10-24T15:46:24.983Z"
+        "Version": "8.4.1",
+        "PublishDate": "2026-11-29T18:41:07.610Z"
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:34:22.114Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:52.672Z"
       }
     ]
   },
@@ -254,8 +254,8 @@
       },
       {
         "Tag": "latest",
-        "Version": "13.1.0",
-        "PublishDate": "2026-07-25T17:39:11.059Z"
+        "Version": "13.1.1",
+        "PublishDate": "2026-11-29T18:41:06.707Z"
       }
     ]
   },
@@ -284,13 +284,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "8.1.8",
-        "PublishDate": "2026-10-24T15:46:20.182Z"
+        "Version": "8.1.9",
+        "PublishDate": "2026-11-29T18:41:22.648Z"
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:36:34.926Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:59.040Z"
       }
     ]
   },
@@ -319,13 +319,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "8.1.7",
-        "PublishDate": "2026-10-24T15:46:31.781Z"
+        "Version": "8.1.8",
+        "PublishDate": "2026-11-29T18:41:13.436Z"
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:32:56.715Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:55.787Z"
       }
     ]
   },
@@ -364,8 +364,8 @@
       },
       {
         "Tag": "next-9",
-        "Version": "14.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:36:27.454Z"
+        "Version": "14.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:56.598Z"
       }
     ]
   },
@@ -394,13 +394,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "8.1.7",
-        "PublishDate": "2026-10-24T15:46:58.011Z"
+        "Version": "8.1.8",
+        "PublishDate": "2026-11-29T18:41:17.791Z"
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:34:27.529Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:56.760Z"
       }
     ]
   },
@@ -428,14 +428,14 @@
         "PublishDate": "2026-04-12T08:20:08.074Z"
       },
       {
-        "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:37:36.254Z"
+        "Tag": "latest",
+        "Version": "8.2.2",
+        "PublishDate": "2026-11-29T18:41:18.582Z"
       },
       {
-        "Tag": "latest",
-        "Version": "8.2.1",
-        "PublishDate": "2026-11-18T20:58:00.313Z"
+        "Tag": "next-9",
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:59.400Z"
       }
     ]
   },
@@ -469,8 +469,8 @@
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:36:35.403Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:59.221Z"
       }
     ]
   },
@@ -484,13 +484,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "13.2.5",
-        "PublishDate": "2026-10-24T15:46:09.823Z"
+        "Version": "13.3.0",
+        "PublishDate": "2026-11-29T18:41:13.676Z"
       },
       {
         "Tag": "next-9",
-        "Version": "14.0.0-next-9.70",
-        "PublishDate": "2026-11-18T21:32:37.506Z"
+        "Version": "14.0.0-next-9.71",
+        "PublishDate": "2026-11-29T15:36:45.994Z"
       }
     ]
   },
@@ -504,8 +504,8 @@
       },
       {
         "Tag": "latest",
-        "Version": "1.0.0-next-9.42",
-        "PublishDate": "2026-11-18T21:36:37.362Z"
+        "Version": "1.0.0-next-9.43",
+        "PublishDate": "2026-11-29T15:36:00.968Z"
       }
     ]
   },
@@ -539,8 +539,8 @@
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:35:36.413Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:59.639Z"
       }
     ]
   },
@@ -548,12 +548,12 @@
     "Package": "@verdaccio/search",
     "Tags": [
       {
-        "Tag": "6-next",
+        "Tag": "latest",
         "Version": "6.0.0-6-next.2",
         "PublishDate": "2023-05-14T10:44:47.629Z"
       },
       {
-        "Tag": "latest",
+        "Tag": "6-next",
         "Version": "6.0.0-6-next.2",
         "PublishDate": "2023-05-14T10:44:47.629Z"
       },
@@ -574,8 +574,8 @@
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:38:41.439Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:03.313Z"
       }
     ]
   },
@@ -609,8 +609,8 @@
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:34:59.187Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:14.821Z"
       }
     ]
   },
@@ -639,13 +639,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "8.1.7",
-        "PublishDate": "2026-10-24T15:46:35.881Z"
+        "Version": "8.1.8",
+        "PublishDate": "2026-11-29T18:42:08.983Z"
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:34:04.255Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:00.417Z"
       }
     ]
   },
@@ -679,8 +679,8 @@
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:34:50.412Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:58.429Z"
       }
     ]
   },
@@ -709,13 +709,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "13.1.7",
-        "PublishDate": "2026-10-24T15:46:35.978Z"
+        "Version": "13.1.8",
+        "PublishDate": "2026-11-29T18:41:37.975Z"
       },
       {
         "Tag": "next-9",
-        "Version": "14.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:33:04.455Z"
+        "Version": "14.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:25.722Z"
       }
     ]
   },
@@ -754,8 +754,8 @@
       },
       {
         "Tag": "latest",
-        "Version": "13.1.0",
-        "PublishDate": "2026-10-24T15:46:04.685Z"
+        "Version": "13.1.1",
+        "PublishDate": "2026-11-29T18:41:07.345Z"
       },
       {
         "Tag": "next-9",
@@ -854,8 +854,8 @@
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:34:21.832Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:52.805Z"
       }
     ]
   },
@@ -884,13 +884,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "13.1.7",
-        "PublishDate": "2026-10-24T15:46:30.539Z"
+        "Version": "13.1.8",
+        "PublishDate": "2026-11-29T18:41:12.843Z"
       },
       {
         "Tag": "next-9",
-        "Version": "14.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:34:27.674Z"
+        "Version": "14.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:46.564Z"
       }
     ]
   },
@@ -924,8 +924,8 @@
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:35:54.989Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:39:03.416Z"
       }
     ]
   },
@@ -953,19 +953,19 @@
         "PublishDate": "2026-10-25T09:53:10.591Z"
       },
       {
-        "Tag": "latest",
-        "Version": "7.1.2",
-        "PublishDate": "2026-11-18T22:13:24.058Z"
+        "Tag": "latest-6",
+        "Version": "6.11.4",
+        "PublishDate": "2026-11-29T19:15:27.897Z"
       },
       {
         "Tag": "next-9",
-        "Version": "9.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:38:11.456Z"
+        "Version": "9.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:22.500Z"
       },
       {
-        "Tag": "latest-6",
-        "Version": "6.11.3",
-        "PublishDate": "2026-11-18T22:04:25.870Z"
+        "Tag": "latest",
+        "Version": "7.1.3",
+        "PublishDate": "2026-11-29T18:07:19.927Z"
       }
     ]
   },
@@ -994,13 +994,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "13.1.8",
-        "PublishDate": "2026-10-24T15:46:35.920Z"
+        "Version": "13.1.9",
+        "PublishDate": "2026-11-29T18:42:39.425Z"
       },
       {
         "Tag": "next-9",
-        "Version": "14.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:33:03.421Z"
+        "Version": "14.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:19.611Z"
       }
     ]
   },
@@ -1029,13 +1029,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "13.1.7",
-        "PublishDate": "2026-10-24T15:46:30.714Z"
+        "Version": "13.1.8",
+        "PublishDate": "2026-11-29T18:41:12.439Z"
       },
       {
         "Tag": "next-9",
-        "Version": "14.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:36:28.944Z"
+        "Version": "14.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:45.968Z"
       }
     ]
   },
@@ -1069,13 +1069,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "13.1.7",
-        "PublishDate": "2026-10-24T15:46:11.612Z"
+        "Version": "13.1.8",
+        "PublishDate": "2026-11-29T18:42:03.832Z"
       },
       {
         "Tag": "next-9",
-        "Version": "14.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:32:36.452Z"
+        "Version": "14.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:36:16.272Z"
       }
     ]
   },
@@ -1109,13 +1109,13 @@
       },
       {
         "Tag": "latest",
-        "Version": "10.5.7",
-        "PublishDate": "2026-10-24T15:48:13.365Z"
+        "Version": "10.5.8",
+        "PublishDate": "2026-11-29T18:41:12.862Z"
       },
       {
         "Tag": "next-9",
-        "Version": "14.0.0-next-9.46",
-        "PublishDate": "2026-11-18T21:33:27.033Z"
+        "Version": "14.0.0-next-9.47",
+        "PublishDate": "2026-11-29T15:35:55.672Z"
       }
     ]
   },
@@ -1154,8 +1154,8 @@
     "Tags": [
       {
         "Tag": "latest",
-        "Version": "11.4.7",
-        "PublishDate": "2026-10-24T15:46:51.907Z"
+        "Version": "11.4.8",
+        "PublishDate": "2026-11-29T18:41:33.665Z"
       }
     ]
   },
@@ -1179,8 +1179,8 @@
       },
       {
         "Tag": "latest",
-        "Version": "10.3.0",
-        "PublishDate": "2026-07-25T17:39:08.322Z"
+        "Version": "10.3.1",
+        "PublishDate": "2026-11-29T18:41:07.827Z"
       }
     ]
   },
@@ -1254,8 +1254,8 @@
       },
       {
         "Tag": "latest",
-        "Version": "8.1.7",
-        "PublishDate": "2026-10-24T15:46:31.349Z"
+        "Version": "8.1.8",
+        "PublishDate": "2026-11-29T18:42:04.117Z"
       }
     ]
   },
@@ -1289,8 +1289,8 @@
       },
       {
         "Tag": "latest",
-        "Version": "8.1.1",
-        "PublishDate": "2026-10-24T15:46:03.700Z"
+        "Version": "8.1.2",
+        "PublishDate": "2026-11-29T18:41:06.940Z"
       }
     ]
   },
@@ -1314,8 +1314,8 @@
       },
       {
         "Tag": "latest",
-        "Version": "8.1.0",
-        "PublishDate": "2026-07-25T17:39:16.551Z"
+        "Version": "8.1.1",
+        "PublishDate": "2026-11-29T18:41:08.233Z"
       }
     ]
   },
